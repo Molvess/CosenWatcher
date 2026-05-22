@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="tr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CosenWatcher</title>
+    <link rel="stylesheet" href="app.css" />
+  </head>
+  <body>
+    <main class="shell">
+      <h1 class="brand-title">CosenWatcher</h1>
+
+      <button id="posterCard" class="poster-card" type="button" aria-label="Önerilen kartı aç">
+        <img id="posterArt" class="poster-art" alt="" />
+        <div class="poster-overlay">
+          <p class="panel-label">Netflix</p>
+          <h2 id="recommendationTitle">Henüz kart yok</h2>
+          <p id="recommendationMeta" class="state-text">
+            RASTGELE’ye bastığında burada bir poster kartı belirecek.
+          </p>
+          <p id="netflixStatus" class="state-text status-line" style="display: none;">Bağlantı bekleniyor.</p>
+        </div>
+      </button>
+
+      <section class="bottom-action">
+        <button id="randomButton" class="random-button" type="button">
+          RASTGELE
+        </button>
+      </section>
+    </main>
+
+    <script src="app.js"></script>
+  </body>
+</html>
